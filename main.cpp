@@ -33,16 +33,40 @@ void fibonacci_step() {
     (void)f1;
 }
 
+void count_bits() {
+    unsigned int n = 0b10110101u;
+    int bits = 0;
+    while (n != 0) {
+        bits += static_cast<int>(n & 1u);
+        n >>= 1;
+    }
+    (void)bits;
+}
+
+void digit_product() {
+    int n = 2345;
+    int product = 1;
+    while (n > 0) {
+        product *= (n % 10);
+        n /= 10;
+    }
+    (void)product;
+}
+
 extern "C" int still_bridge();
-extern "C" void golden_meadow();
-extern "C" void clever_quartz();
+extern "C" void misty_compass();
+extern "C" void noble_ripple();
+extern "C" void ivory_summit();
 
 int main() {
     count_zeros();
     parity_count();
     bit_flip();
     fibonacci_step();
-    golden_meadow();
-    clever_quartz();
+    count_bits();
+    digit_product();
+    misty_compass();
+    noble_ripple();
+    ivory_summit();
     return still_bridge();
 }
